@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Remix IDE
+remix.config.json
+
+# Artifacts and build outputs
+artifacts/
+build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Test coverage
+coverage/
+
+# Hardhat and Truffle
+cache/
+dist/
+
+.deps/
+.states/
+artifacts/
